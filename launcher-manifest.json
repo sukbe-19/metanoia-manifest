@@ -1,0 +1,8 @@
+{
+  "min_launcher_version": "0.1.0",
+  "instances": {
+    "dragons-1.20.1": { "server": null, "auto_join": true, "modpack": null },
+    "vanilla-plus": { "server": null, "auto_join": false, "modpack": null }
+  },
+  "event": null
+}
