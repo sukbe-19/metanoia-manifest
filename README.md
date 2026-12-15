@@ -1,4 +1,21 @@
-# Manifiesto de Metanoia Launcher
+# Metanoia Launcher
+
+Metanoia Launcher is a free, non-commercial Windows launcher that a small group of friends uses to
+install and play its Minecraft: Java Edition modpacks. It is in development. The launcher's source
+code is in a private repository; this public one holds the configuration file it reads.
+
+**How it uses a Microsoft account**
+
+- Players sign in with their own account on Microsoft's sign-in page.
+- The launcher uses the Minecraft API to read the player's profile, start the game and change their
+  skin.
+- The session is stored on the player's PC, in Windows Credential Manager. It is not sent to us.
+
+**Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.**
+
+---
+
+## Manifiesto del launcher (documentación en español)
 
 El launcher lee `launcher-manifest.json` al abrirse y antes de jugar. Los cambios pueden tardar
 unos 5 minutos en llegar a los jugadores.
@@ -7,7 +24,7 @@ unos 5 minutos en llegar a los jugadores.
 decide qué mods se instalan en el PC de los jugadores, así que protege la cuenta con verificación
 en dos pasos.
 
-## Campos
+### Campos
 
 | Campo | Qué hace |
 |---|---|
@@ -31,7 +48,7 @@ Un evento se escribe así. Las fechas son opcionales y llevan zona horaria:
 }
 ```
 
-## Publicar un modpack nuevo
+### Publicar un modpack nuevo
 
 1. Sube el archivo a `modpacks/` con la versión en el nombre, por ejemplo `dragons-1.1.0.mrpack`.
    No reemplaces uno ya publicado: usa siempre un nombre nuevo.
