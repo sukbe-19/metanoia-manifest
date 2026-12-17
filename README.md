@@ -11,11 +11,11 @@ code is in a private repository; this public one holds the configuration file it
   skin.
 - The session is stored on the player's PC, in Windows Credential Manager. It is not sent to us.
 
-**Offline mode**
+**Game ownership is required**
 
-Current development builds include an offline mode that does not check game ownership. Before the
-first public release, offline play will require the player to have first linked a Microsoft account
-that owns Minecraft: Java Edition. This change is planned and not implemented yet.
+Before installing or starting the game, the launcher checks that the signed-in account owns
+Minecraft: Java Edition. Without that confirmation it does not install or start anything. There is
+no offline mode and no alternative account service.
 
 **Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.**
 
